@@ -12,7 +12,8 @@ Run the app on Kaggle's free P100 GPUs without your own hardware.
 1. In Kaggle, click **Notebooks > New Notebook > From URL** and paste the URL of
    `ai_image_generator_kaggle.ipynb` in your repo (or upload the file).
 2. In the notebook, set **Settings > Accelerator = GPU x2 (P100)**.
-3. Edit the first code cell if you want to clone *your* repo instead of the upstream one:
+3. Edit the first code cell if you want to clone *your* repo instead of the upstream one
+   (the default already points at this repo — `https://github.com/cleembus/ai-image-generator`):
    ```python
    REPO_URL = "https://github.com/<you>/ai-image-generator"
    ```
