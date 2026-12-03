@@ -7,7 +7,8 @@ cd "$(dirname "$0")"
 
 echo "Installing dependencies..."
 pip install -q --upgrade pip
-pip install -q pygit2==1.15.1
+# pygit2 is intentionally NOT installed - it's only for auto-updates and fails to build on Kaggle.
+# launch.py (what we run) does not need it.
 pip install -q -r requirements_versions.txt
 # Compatibility pins (Gradio 3.41.2 breaks with the newest starlette/fastapi/jinja2).
 pip install -q "starlette==0.36.3" "fastapi==0.109.2" "jinja2==3.1.6"
