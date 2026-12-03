@@ -71,6 +71,21 @@ python entry_with_update.py
 
 The web interface will be available at `http://localhost:7860`
 
+## ☁️ Run on Kaggle (free GPU, no local hardware needed)
+
+If you don't have a GPU or enough RAM locally, you can run the whole app on Kaggle's
+free **P100 GPUs**. The `ai_image_generator_kaggle.ipynb` in this repo is set up for exactly
+that — it clones the code, installs the right dependencies, and opens a public UI link.
+
+1. Go to [kaggle.com](https://kaggle.com) → **Notebooks** → **New Notebook** → **From URL**,
+   and use:
+   `https://raw.githubusercontent.com/cleembus/ai-image-generator/main/ai_image_generator_kaggle.ipynb`
+2. In the notebook set **Settings → Accelerator = GPU x2 (P100)**.
+3. **Run all cells.** A `https://….gradio.live` link prints out — open it in your browser to use it.
+
+The link stays live while the session runs (~30 min idle, then it pauses — re-run for a fresh one).
+The first run downloads the ~6.6 GB model, so allow a couple of minutes.
+
 ## 📁 Project Structure
 
 ```
